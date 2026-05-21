@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <!-- Sets the character encoding -->
+  <meta charset="UTF-8">
+
+  <!-- Makes the page work well on mobile phones -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Title shown in the browser tab -->
+  <title>Super Dev Portfolio World</title>
+
+  <!-- Google Font - pixel game style font -->
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+
+  <!-- Our CSS file -->
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <!-- ==============================
+       START SCREEN
+  ============================== -->
+  <div id="startScreen">
+    <h1>SUPER DEV WORLD</h1>
+    <p>
+      PLAY MY INTERACTIVE PORTFOLIO GAME
+      <br><br>
+      COLLECT ALL COINS 🪙
+      <br>
+      AVOID ENEMIES 👾
+      <br><br>
+      MOVE WITH ARROW KEYS
+      <br>
+      JUMP WITH SPACE BAR
+    </p>
+    <button id="startButton">START GAME</button>
+  </div>
+
+
+  <!-- ==============================
+       GAME WORLD
+       Everything inside here scrolls together
+  ============================== -->
+  <div id="gameWorld">
+
+    <!-- Moon in the sky -->
+    <div id="moon"></div>
+
+    <!-- Background buildings (more = richer skyline) -->
+    <div class="building" id="building1"></div>
+    <div class="building" id="building2"></div>
+    <div class="building" id="building3"></div>
+    <div class="building" id="building4"></div>
+    <div class="building" id="building5"></div>
+    <div class="building" id="building6"></div>
+    <div class="building" id="building7"></div>
+    <div class="building" id="building8"></div>
+    <div class="building" id="building9"></div>
+    <div class="building" id="building10"></div>
+
+    <!-- Ground -->
+    <div id="ground"></div>
+
+    <!-- Player Character -->
+    <div id="player">
+      <div id="helmet"></div>
+      <div id="neck"></div>
+      <div id="body"></div>
+      <div id="legs">
+        <div class="leg" id="leftLeg"></div>
+        <div class="leg" id="rightLeg"></div>
+      </div>
+    </div>
+
+    <!-- ==============================
+         INFO PANELS (inside game world)
+    ============================== -->
+
+    <div class="infoPanel" id="panel1">
+      <h2>ABOUT ME</h2>
+      <p>
+        CREATIVE FRONTEND DEVELOPER
+        <br><br>
+        I BUILD 3D WEBSITES,
+        <br>
+        GAME UI,
+        <br>
+        INTERACTIVE EXPERIENCES
+      </p>
+    </div>
+
+    <div class="infoPanel" id="panel2">
+      <h2>SKILLS</h2>
+      <div class="skillBox">HTML</div>
+      <div class="skillBox">CSS</div>
+      <div class="skillBox">JAVASCRIPT</div>
+      <div class="skillBox">REACT</div>
+    </div>
+
+    <div class="infoPanel" id="panel3">
+      <h2>PROJECTS</h2>
+      <div class="projectItem">3D GAME WEBSITE</div>
+      <div class="projectItem">CYBERPUNK UI</div>
+      <div class="projectItem">INTERACTIVE DASHBOARD</div>
+    </div>
+
+    <div class="infoPanel" id="panel4">
+      <h2>CONTACT</h2>
+      <p>
+        EMAIL: jainilpatel301208@gmail.com
+        <br><br>
+        GITHUB: github.com/jainilpatel301208
+        <br><br>
+        INSTAGRAM: @jainil.30
+      </p>
+    </div>
+
+    <!-- ==============================
+         COINS (inside game world)
+    ============================== -->
+    <div class="coin" id="coin1"></div>
+    <div class="coin" id="coin2"></div>
+    <div class="coin" id="coin3"></div>
+    <div class="coin" id="coin4"></div>
+    <div class="coin" id="coin5"></div>
+
+    <!-- ==============================
+         ENEMIES (inside game world)
+    ============================== -->
+    <div class="enemy" id="enemy1"></div>
+    <div class="enemy" id="enemy2"></div>
+    <div class="enemy" id="enemy3"></div>
+    <div class="enemy" id="enemy4"></div>
+
+    <!-- ==============================
+         FINISH LINE
+    ============================== -->
+    <div id="finishLine"></div>
+
+  </div><!-- end gameWorld -->
+
+
+  <!-- ==============================
+       TOP UI BAR (fixed on screen)
+  ============================== -->
+  <div id="uiBar">
+    <span id="coinCount">COINS: 0</span>
+    <span id="worldName">WORLD: DEV-1</span>
+  </div>
+
+
+  <!-- ==============================
+       GAME OVER SCREEN
+  ============================== -->
+  <div id="gameOverScreen">
+    <h1>💀 GAME OVER</h1>
+    <p>YOU HIT AN ENEMY!</p>
+    <button id="retryButton">TRY AGAIN</button>
+  </div>
+
+
+  <!-- ==============================
+       WIN SCREEN
+       Shows when player reaches finish line
+  ============================== -->
+  <div id="winScreen">
+    <h1>🏆 YOU WIN!</h1>
+    <p>YOU REACHED THE END OF<br>DEV WORLD!</p>
+    <div class="score" id="finalScore">COINS: 0 / 5</div>
+    <button id="playAgainButton">PLAY AGAIN</button>
+  </div>
+
+
+  <!-- ==============================
+       MISSION COMPLETE POPUP
+  ============================== -->
+  <div id="missionPopup">
+    <div id="popupBox">
+      <h1>🚀 MISSION COMPLETE!</h1>
+      <p>YOU COLLECTED ALL COINS!<br><br>SEND ME A MESSAGE BELOW.</p>
+      <form id="contactForm">
+        <input type="text"   placeholder="YOUR NAME"    required>
+        <input type="email"  placeholder="YOUR EMAIL"   required>
+        <textarea            placeholder="YOUR MESSAGE" required></textarea>
+        <button type="submit" id="sendButton">SEND MESSAGE</button>
+      </form>
+      <button id="closePopup">✕ CLOSE</button>
+    </div>
+  </div>
+
+
+  <!-- JavaScript file - always at the bottom -->
+  <script src="script.js"></script>
+
+</body>
+</html>
